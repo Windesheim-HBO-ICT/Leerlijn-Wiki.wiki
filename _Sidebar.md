@@ -1,6 +1,6 @@
 # Leertaken
 
-- [Regels voor bijdragen]()
+- [Regels voor bijdragen](Regels-Voor-Bijdragen)
 - [Home](Home)
 
 # Content maken voor quartz
