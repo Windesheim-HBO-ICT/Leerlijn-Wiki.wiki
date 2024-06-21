@@ -5,7 +5,7 @@
 
 # Content maken voor quartz
 
-[Introductie](Quartz_Introductie)
+[Introductie](Quartz-Introductie)
 
 ### Markdown
 
